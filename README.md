@@ -1,1 +1,3 @@
-# Hi, I am Shriyash Mirdode
+# Hi, I am Shriyash Mirdode 👋🏻
+
+**Student & Passionate Learner** | Exploring new Tech Stacks :)
